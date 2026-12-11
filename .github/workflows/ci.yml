@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  test-and-smoke-bench:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Rust stable toolchain
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy
+
+      - name: Cache Cargo registry and target
+        uses: Swatinem/rust-cache@v2
+
+      - name: Run Clippy lints
+        run: cargo clippy --all-targets -- -D warnings
+
+      - name: Run unit & concurrency race-test suite
+        run: cargo test -- --nocapture
+
+      - name: Build release binaries
+        run: cargo build --release --bins
+
+      - name: Run quick release smoke benchmark (16 clients, 5s, 0 stale overwrites)
+        run: |
+          ./target/release/load-bench \
+            --smoke \
+            --out-json /tmp/ci_smoke_results.json \
+            --out-svg /tmp/ci_smoke_summary.svg
