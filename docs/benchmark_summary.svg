@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="620" viewBox="0 0 1120 620">
+  <rect width="1120" height="620" fill="#0f172a" rx="14"/>
+  <rect x="20" y="18" width="1080" height="86" fill="#1e293b" rx="10" stroke="#334155"/>
+  <text x="38" y="48" fill="#f8fafc" font-size="20" font-weight="700" font-family="system-ui, -apple-system, sans-serif">Rust Full-Duplex Streaming Voice Gateway — 128-Client Sustained Load Benchmark</text>
+  <text x="38" y="72" fill="#94a3b8" font-size="12.5" font-family="monospace">Synthetic Local Loopback (--release) | 65.1s | 110652 turns (1698.6 turns/s) | 33118 barge-in/revisions (29.9%) | 0 stale overwrites</text>
+  <text x="38" y="92" fill="#64748b" font-size="11.5" font-family="monospace">Host: 13th Gen Intel(R) Core(TM) i9-13980HX (32 vCPUs) | Semaphore Cap: 96 | WS Ingress P50/P99: 0/3 us | Total Frames: 1589247 (24396 frames/s)</text>
+
+  <!-- Left Panel -->
+  <rect x="20" y="118" width="500" height="478" fill="#1e293b" rx="10" stroke="#334155"/>
+  <text x="34" y="144" fill="#f1f5f9" font-size="14.5" font-weight="700" font-family="system-ui, sans-serif">Split-Stage &amp; Path Latencies (P50 solid / P95 mid / P99 pale)</text>
+  <text x="34" y="175" fill="#e2e8f0" font-size="12.5" font-weight="600">Cold Turn TTFA</text>
+  <rect x="188" y="157" width="234.8" height="10" rx="3" fill="#ef4444" fill-opacity="0.28"/>
+  <rect x="188" y="169" width="228.7" height="10" rx="3" fill="#ef4444" fill-opacity="0.58"/>
+  <rect x="188" y="181" width="161.9" height="12" rx="3" fill="#ef4444"/>
+  <text x="188.0" y="207" fill="#cbd5e1" font-size="11" font-family="monospace">P50 66.24 | P95 93.58 | P99 96.06 ms</text>
+  <text x="34" y="241" fill="#e2e8f0" font-size="12.5" font-weight="600">Revised Turn TTFA</text>
+  <rect x="188" y="223" width="23.4" height="10" rx="3" fill="#f59e0b" fill-opacity="0.28"/>
+  <rect x="188" y="235" width="20.1" height="10" rx="3" fill="#f59e0b" fill-opacity="0.58"/>
+  <rect x="188" y="247" width="7.1" height="12" rx="3" fill="#f59e0b"/>
+  <text x="188.0" y="273" fill="#cbd5e1" font-size="11" font-family="monospace">P50 2.90 | P95 8.24 | P99 9.56 ms</text>
+  <text x="34" y="307" fill="#e2e8f0" font-size="12.5" font-weight="600">Speculative Hit TTFA</text>
+  <rect x="188" y="289" width="20.9" height="10" rx="3" fill="#10b981" fill-opacity="0.28"/>
+  <rect x="188" y="301" width="15.0" height="10" rx="3" fill="#10b981" fill-opacity="0.58"/>
+  <rect x="188" y="313" width="6.6" height="12" rx="3" fill="#10b981"/>
+  <text x="188.0" y="339" fill="#cbd5e1" font-size="11" font-family="monospace">P50 2.71 | P95 6.15 | P99 8.57 ms</text>
+  <text x="34" y="373" fill="#e2e8f0" font-size="12.5" font-weight="600">Semaphore Queue Wait</text>
+  <rect x="188" y="355" width="65.8" height="10" rx="3" fill="#3b82f6" fill-opacity="0.28"/>
+  <rect x="188" y="367" width="59.5" height="10" rx="3" fill="#3b82f6" fill-opacity="0.58"/>
+  <rect x="188" y="379" width="45.3" height="12" rx="3" fill="#3b82f6"/>
+  <text x="188.0" y="405" fill="#cbd5e1" font-size="11" font-family="monospace">P50 18.53 | P95 24.34 | P99 26.93 ms</text>
+  <text x="34" y="439" fill="#e2e8f0" font-size="12.5" font-weight="600">Barge-In E2E Cancel</text>
+  <rect x="188" y="421" width="2.0" height="10" rx="3" fill="#8b5cf6" fill-opacity="0.28"/>
+  <rect x="188" y="433" width="2.0" height="10" rx="3" fill="#8b5cf6" fill-opacity="0.58"/>
+  <rect x="188" y="445" width="2.0" height="12" rx="3" fill="#8b5cf6"/>
+  <text x="188.0" y="471" fill="#cbd5e1" font-size="11" font-family="monospace">P50 0.11 | P95 0.25 | P99 0.35 ms</text>
+  <text x="34" y="505" fill="#e2e8f0" font-size="12.5" font-weight="600">Cancel Cleanup (Server)</text>
+  <rect x="188" y="487" width="2.0" height="10" rx="3" fill="#06b6d4" fill-opacity="0.28"/>
+  <rect x="188" y="499" width="2.0" height="10" rx="3" fill="#06b6d4" fill-opacity="0.58"/>
+  <rect x="188" y="511" width="2.0" height="12" rx="3" fill="#06b6d4"/>
+  <text x="188.0" y="537" fill="#cbd5e1" font-size="11" font-family="monospace">P50 4 us | P95 17 us | P99 30 us</text>
+
+  <!-- Right Panel -->
+  <rect x="536" y="118" width="564" height="478" fill="#1e293b" rx="10" stroke="#334155"/>
+  <text x="556" y="144" fill="#f1f5f9" font-size="14.5" font-weight="700" font-family="system-ui, sans-serif">Gateway Process RSS Memory Stability (1s /proc VmRSS)</text>
+  <line x1="610" y1="435.0" x2="1075" y2="435.0" stroke="#334155" stroke-dasharray="3,4" stroke-width="1"/>
+  <text x="602" y="439.0" fill="#94a3b8" font-size="11" text-anchor="end" font-family="monospace">0.0 MB</text>
+  <line x1="610" y1="370.0" x2="1075" y2="370.0" stroke="#334155" stroke-dasharray="3,4" stroke-width="1"/>
+  <text x="602" y="374.0" fill="#94a3b8" font-size="11" text-anchor="end" font-family="monospace">16.7 MB</text>
+  <line x1="610" y1="305.0" x2="1075" y2="305.0" stroke="#334155" stroke-dasharray="3,4" stroke-width="1"/>
+  <text x="602" y="309.0" fill="#94a3b8" font-size="11" text-anchor="end" font-family="monospace">33.4 MB</text>
+  <line x1="610" y1="240.0" x2="1075" y2="240.0" stroke="#334155" stroke-dasharray="3,4" stroke-width="1"/>
+  <text x="602" y="244.0" fill="#94a3b8" font-size="11" text-anchor="end" font-family="monospace">50.1 MB</text>
+  <line x1="610" y1="175.0" x2="1075" y2="175.0" stroke="#334155" stroke-dasharray="3,4" stroke-width="1"/>
+  <text x="602" y="179.0" fill="#94a3b8" font-size="11" text-anchor="end" font-family="monospace">66.7 MB</text>
+
+  <line x1="610" y1="175" x2="610" y2="435" stroke="#475569" stroke-width="1.5"/>
+  <line x1="610" y1="435" x2="1075" y2="435" stroke="#475569" stroke-width="1.5"/>
+  <polygon points="610.0,435.0 610.0,422.3 617.2,310.3 624.3,301.6 631.5,298.6 638.6,293.8 645.8,290.8 652.9,277.2 660.1,266.5 667.2,265.5 674.4,264.6 681.5,264.6 688.7,263.6 695.8,262.6 703.0,262.6 710.2,261.6 717.3,260.7 724.5,260.7 731.6,260.7 738.8,260.7 745.9,259.7 753.1,258.7 760.2,259.9 767.4,259.9 774.5,259.9 781.7,259.9 788.8,259.9 796.0,259.9 803.1,259.9 810.3,259.9 817.4,259.9 824.6,255.1 831.8,247.3 838.9,247.3 846.1,247.3 853.2,246.3 860.4,246.3 867.5,246.3 874.7,246.3 881.8,246.3 889.0,246.3 896.1,246.3 903.3,246.3 910.4,245.3 917.6,244.4 924.8,244.4 931.9,244.4 939.1,244.4 946.2,244.4 953.4,244.4 960.5,244.4 967.7,244.4 974.9,244.4 982.0,244.4 989.2,243.4 996.3,243.4 1003.5,243.4 1010.6,243.4 1017.8,243.4 1024.9,243.4 1032.1,243.4 1039.2,243.4 1046.4,242.4 1053.5,242.4 1060.7,242.4 1067.8,242.4 1075.0,290.3 1075.0,435.0" fill="#10b981" fill-opacity="0.16"/>
+  <polyline points="610.0,422.3 617.2,310.3 624.3,301.6 631.5,298.6 638.6,293.8 645.8,290.8 652.9,277.2 660.1,266.5 667.2,265.5 674.4,264.6 681.5,264.6 688.7,263.6 695.8,262.6 703.0,262.6 710.2,261.6 717.3,260.7 724.5,260.7 731.6,260.7 738.8,260.7 745.9,259.7 753.1,258.7 760.2,259.9 767.4,259.9 774.5,259.9 781.7,259.9 788.8,259.9 796.0,259.9 803.1,259.9 810.3,259.9 817.4,259.9 824.6,255.1 831.8,247.3 838.9,247.3 846.1,247.3 853.2,246.3 860.4,246.3 867.5,246.3 874.7,246.3 881.8,246.3 889.0,246.3 896.1,246.3 903.3,246.3 910.4,245.3 917.6,244.4 924.8,244.4 931.9,244.4 939.1,244.4 946.2,244.4 953.4,244.4 960.5,244.4 967.7,244.4 974.9,244.4 982.0,244.4 989.2,243.4 996.3,243.4 1003.5,243.4 1010.6,243.4 1017.8,243.4 1024.9,243.4 1032.1,243.4 1039.2,243.4 1046.4,242.4 1053.5,242.4 1060.7,242.4 1067.8,242.4 1075.0,290.3 " fill="none" stroke="#10b981" stroke-width="2.5"/>
+  <text x="610" y="453" fill="#94a3b8" font-size="11" font-family="monospace">0s</text>
+  <text x="842.5" y="453" fill="#94a3b8" font-size="11" text-anchor="middle" font-family="monospace">33s</text>
+  <text x="1075" y="453" fill="#94a3b8" font-size="11" text-anchor="end" font-family="monospace">65s</text>
+
+  <!-- Right Panel KPI Box -->
+  <rect x="556" y="472" width="524" height="106" fill="#0f172a" rx="8" stroke="#334155"/>
+  <text x="572" y="497" fill="#10b981" font-size="12.5" font-weight="700" font-family="monospace">MEMORY &amp; RACE-SAFETY VERIFICATION</text>
+  <text x="572" y="519" fill="#e2e8f0" font-size="10.5" font-family="monospace">RSS: cold 3.25 MB | warm(5s) 37.00 MB -&gt; peak 49.43 MB -&gt; end 34.04 MB</text>
+  <text x="572" y="540" fill="#e2e8f0" font-size="10.5" font-family="monospace">Steady Drift: -2.96 MB | Post-Close: 34.04 MB | Client Stale Overwrites: 0</text>
+  <text x="572" y="561" fill="#e2e8f0" font-size="10.5" font-family="monospace">Spec Hits: 55563 (Cache Reuses: 20622) | Cold: 38525 | Srv Drops: 8</text>
+</svg>
